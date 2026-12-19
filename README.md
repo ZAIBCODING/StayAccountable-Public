@@ -141,8 +141,8 @@ Rate limits are enforced on the backend so that the mobile application's interfa
 | Password-reset requests and email-verification resends | 3 requests per 10 minutes |
 | Code verification and password-reset submission | 10 requests per 10 minutes |
 | AI verification | 5 requests per minute |
-| Daily photo verification | 30 attempts per account |
-| Daily video verification | 30 attempts per account |
+| Daily photo verification | 30 attempts day |
+| Daily video verification | 30 attempts day |
 
 Short-term endpoint limits use IP-based rate limiting. Daily AI quotas are separate, database-backed counters indexed by account, date, and media type. Atomic conditional updates prevent simultaneous requests from exceeding the daily allowance. An attempt is recorded before contacting the AI service, so a failed AI assessment cannot be used to avoid the quota.
 
