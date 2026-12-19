@@ -18,6 +18,16 @@ The application is designed for everyday goals such as exercising, studying, com
 
 I developed StayAccountable as an independent software development project, taking it from an initial concept to a deployed backend, a live public website, and a production-ready testing workflow.
 
+## Project Highlights
+
+- Independently developed a full-stack iOS application from concept to TestFlight distribution.
+- Implemented AI-powered photo and video verification using OpenAI and OpenCV.
+- Built a security-focused authentication system with Argon2 password hashing, JWT authentication, refresh-token rotation, session revocation, and account lockouts.
+- Developed 90+ automated backend tests integrated with GitHub Actions CI.
+- Created a custom native Swift module integrating Apple's AlarmKit framework.
+- Implemented offline verification, database-backed usage quotas, and timezone-aware recurring tasks.
+- Deployed production backend infrastructure, PostgreSQL, transactional email services, and a public marketing website.
+
 ## Core Features
 
 - **Personal commitments:** Create, edit, and delete one-time or recurring daily tasks, with a scheduled date, time, and custom verification instructions.
